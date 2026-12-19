@@ -2,13 +2,13 @@
 
 《우병침법》（檢索用譯題《牛病鍼法》）是韓國國立韓文博物館所藏的諺文獸醫手卷，館號 한구 6556，館方推定為十九世紀末抄本，抄者不詳。卷中記載牛隻病名及照護，首尾重題。圈記、方言詞與舊拼法可用於研究韓國獸醫史、畜牧文化及韓語書寫。
 
-舊諺文連筆密集，保留大量暫讀或未辨字。引用前請對照原圖。全卷 4 幅附原圖連結，提供逐欄及閱讀用 TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。未經韓語史專家審定或人工全文校訂。
+舊諺文連筆密集，保留大量暫讀或未辨字。引用前請對照原圖。全卷 4 幅附原圖連結，提供逐欄及閱讀用 TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐幅回圖裁定，附校訂紀錄。未經韓語史專家審定或人工全文校訂。
 
 Ubyeongchimbeop (우병침법) is an anonymous Korean veterinary scroll in Hangul. The National Hangeul Museum dates this manuscript, Hangu 6556, tentatively to the late nineteenth century. Vocabulary for cattle ailments, manuscript circles and historical spellings document rural veterinary writing and regional language use.
 
-Many cursive Hangul readings are tentative or unresolved. Please check the images before quoting. The dataset links all four photographs to their scans. It includes column and reading texts, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. No expert review or full human collation.
+Many cursive Hangul readings are tentative or unresolved. Please check the images before quoting. The dataset links all four photographs to their scans. It includes column and reading texts, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the scans, with a decision log. No expert review or full human collation.
 
-**v0.1.0** · [本版 DOI](https://doi.org/10.5281/zenodo.25427511) · [系列 DOI](https://doi.org/10.5281/zenodo.25427510) · [書誌](https://archives.hangeul.go.kr/ko/M000000605/archv/ot/view?rcrdId=11552) · [館藏資料](https://archives.hangeul.go.kr/ko/M000000605/api/archv/ot/view?rcrdId=11552) · [GitHub](https://github.com/poplolioi11/nmh-11552-ubyeongchimbeop)
+**v0.2.0** · [本版 DOI](https://doi.org/10.5281/zenodo.25427720) · [系列 DOI](https://doi.org/10.5281/zenodo.25427510) · [書誌](https://archives.hangeul.go.kr/ko/M000000605/archv/ot/view?rcrdId=11552) · [館藏資料](https://archives.hangeul.go.kr/ko/M000000605/api/archv/ot/view?rcrdId=11552) · [GitHub](https://github.com/poplolioi11/nmh-11552-ubyeongchimbeop)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -27,13 +27,13 @@ Read the scroll from right to left, starting on 001. Both the opening and closin
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標小字、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 29 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 24 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 182 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 177 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links the museum record and each source image. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。起點從零起算，定位字串不含〖〗。 [初錄版](../v0.1.0/README.md)
 
 ## Methods
 
-<p>AI 按原圖初錄。直欄從右至左。比對重攝處的欄首、欄尾與筆跡，重複完整欄只收一次。保留圈記與舊拼法，未按現代韓語改寫。</p><p>AI transcription from the scans. Columns run from right to left. Overlapping passages were aligned by handwriting at the beginning and end of each column. Historical spelling and circle marks are retained.</p>
+<p>兩份 AI 讀稿分開保存，逐幅回圖核對，另附校記。直欄從右至左。比對重攝處的欄首、欄尾與筆跡，重複完整欄只收一次。保留圈記與舊拼法，未按現代韓語改寫。</p><p>Two separately recorded AI readings were compared with the images and editorial decisions logged. Columns run from right to left. Overlapping passages were aligned by handwriting at the beginning and end of each column. Historical spelling and circle marks are retained.</p>
 
 ## Notes
 
@@ -43,6 +43,6 @@ Read the scroll from right to left, starting on 001. Both the opening and closin
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《우병침법》（牛病鍼法，韓國國立韓文博物館藏 한구 6556） / Ubyeongchimbeop — A Korean Veterinary Scroll on Cattle in Historical Hangul*. v0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25427511
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《우병침법》（牛病鍼法，韓國國立韓文博物館藏 한구 6556） / Ubyeongchimbeop — A Korean Veterinary Scroll on Cattle in Historical Hangul*. v0.2.0. Zenodo. https://doi.org/10.5281/zenodo.25427720
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/nmh-11552-ubyeongchimbeop/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version DOI and column ID to report a correction. See [rights](LICENSE.md).
